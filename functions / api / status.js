@@ -1,3 +1,4 @@
+// Pages Functions: ไฟล์ functions/api/status.js จะกลายเป็น URL /api/status
 export async function onRequest(context) {
   return Response.json({
     status: "ok",
